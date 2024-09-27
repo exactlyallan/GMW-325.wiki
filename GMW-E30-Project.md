@@ -1,0 +1,22 @@
+## Welcome to the GMW wiki!
+
+### Engine
+List of engine upgrades.
+
+### Transmission
+Lit of transmission upgrades. 
+
+### Suspension
+List of updated suspension components.
+
+### Brakes
+List of updated brake components.
+
+### Body
+List of altered body components.
+
+### Interior
+List of altered interior components.
+
+### Electronics
+List of wiring and electronic updates.
