@@ -4,7 +4,10 @@
 List of engine upgrades.
 
 ### Transmission
-Lit of transmission upgrades. 
+List of transmission upgrades. 
+
+### Exhaust
+List of exhaust alterations. 
 
 ### Suspension
 List of updated suspension components.
